@@ -1,0 +1,515 @@
+[
+ {
+  "number": 1,
+  "file": "Cafe-Parle-01-Un-cafe.mp3",
+  "bytes": 6577925,
+  "seconds": 817.55,
+  "chapters": 12,
+  "lufs": -19.18,
+  "true_peak": -2.05,
+  "codec": "mp3 44100 Hz 1ch 64k",
+  "title": "Un café, s'il vous plaît",
+  "title_en": "A coffee, please",
+  "summary": "You walk into a bakery in Paris and order a coffee and a croissant. The greeting ritual, asking politely, asking the price, numbers 1 to 10, and your first curveball: for here or to go?",
+  "phrases": [
+   [
+    "Bonjour.",
+    "Hello. Say it first, every time."
+   ],
+   [
+    "Je voudrais un café, s'il vous plaît.",
+    "I'd like a coffee, please."
+   ],
+   [
+    "Et avec ça ?",
+    "Anything else?"
+   ],
+   [
+    "Un croissant / une baguette",
+    "a croissant / a baguette"
+   ],
+   [
+    "C'est tout.",
+    "That's all."
+   ],
+   [
+    "C'est combien ?",
+    "How much is it?"
+   ],
+   [
+    "Ça fait quatre euros cinquante.",
+    "That comes to 4.50."
+   ],
+   [
+    "Voilà.",
+    "Here you go."
+   ],
+   [
+    "Sur place ou à emporter ?",
+    "For here or to go?"
+   ],
+   [
+    "Merci, bonne journée, au revoir.",
+    "Thanks, have a good day, goodbye."
+   ],
+   [
+    "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix",
+    "1 to 10"
+   ]
+  ],
+  "chapter_list": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    19.249,
+    "The scene"
+   ],
+   [
+    73.827,
+    "New phrases"
+   ],
+   [
+    236.21,
+    "Numbers 1 to 10"
+   ],
+   [
+    289.561,
+    "Un or une"
+   ],
+   [
+    317.399,
+    "Build sentences"
+   ],
+   [
+    441.66,
+    "Shadowing"
+   ],
+   [
+    538.121,
+    "Role-play"
+   ],
+   [
+    637.632,
+    "At natural speed"
+   ],
+   [
+    665.484,
+    "Quick-fire review"
+   ],
+   [
+    754.057,
+    "Pronunciation"
+   ],
+   [
+    788.981,
+    "Three sentences of the day"
+   ]
+  ]
+ },
+ {
+  "number": 2,
+  "file": "Cafe-Parle-02-A-la-boulangerie.mp3",
+  "bytes": 7613212,
+  "seconds": 946.96,
+  "chapters": 13,
+  "lufs": -19.14,
+  "true_peak": -1.32,
+  "codec": "mp3 44100 Hz 1ch 64k",
+  "title": "À la boulangerie",
+  "title_en": "At the bakery",
+  "summary": "At the bakery: ask what they have, say what you'll take, and understand prices up to twenty euros. Numbers 11 to 20, and the three nasal vowels.",
+  "phrases": [
+   [
+    "Vous avez des croissants ?",
+    "Do you have croissants?"
+   ],
+   [
+    "Oui, bien sûr.",
+    "Yes, of course."
+   ],
+   [
+    "Je prends deux croissants.",
+    "I'll take two croissants."
+   ],
+   [
+    "un pain au chocolat",
+    "a chocolate croissant"
+   ],
+   [
+    "Alors, ...",
+    "So, ... (buys you thinking time)"
+   ],
+   [
+    "onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt",
+    "11 to 20"
+   ],
+   [
+    "Non, merci.",
+    "No, thank you."
+   ],
+   [
+    "cinquante",
+    "fifty"
+   ],
+   [
+    "Ça fait douze euros vingt.",
+    "That comes to 12.20."
+   ],
+   [
+    "Sound: vingt, bien, pain / bonjour, combien, onze / croissant, je prends, cinquante",
+    "the three nasal vowels"
+   ]
+  ],
+  "chapter_list": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    17.374,
+    "Warm-up"
+   ],
+   [
+    85.873,
+    "The scene"
+   ],
+   [
+    150.09,
+    "New phrases"
+   ],
+   [
+    264.363,
+    "Numbers 11 to 20"
+   ],
+   [
+    341.238,
+    "Prices"
+   ],
+   [
+    434.728,
+    "Prices by ear"
+   ],
+   [
+    488.965,
+    "Build sentences"
+   ],
+   [
+    612.424,
+    "Sound: the nasal vowels"
+   ],
+   [
+    674.509,
+    "Shadowing"
+   ],
+   [
+    782.939,
+    "Role-play"
+   ],
+   [
+    887.821,
+    "At natural speed"
+   ],
+   [
+    919.226,
+    "Three sentences of the day"
+   ]
+  ]
+ },
+ {
+  "number": 3,
+  "file": "Cafe-Parle-03-En-terrasse.mp3",
+  "bytes": 7726966,
+  "seconds": 961.18,
+  "chapters": 10,
+  "lufs": -19.19,
+  "true_peak": -1.8,
+  "codec": "mp3 44100 Hz 1ch 64k",
+  "title": "En terrasse",
+  "title_en": "On the café terrace",
+  "summary": "An evening on a café terrace: a table for two, wine, beer and the free jug of water, saying that something is good, and asking for the bill. Plus c'est / ce n'est pas, il y a, and the two French u sounds.",
+  "phrases": [
+   [
+    "Bonsoir. / Bonne soirée.",
+    "Good evening. / Have a good evening."
+   ],
+   [
+    "Une table pour deux, s'il vous plaît.",
+    "A table for two, please."
+   ],
+   [
+    "Vous désirez ?",
+    "What would you like?"
+   ],
+   [
+    "un verre de vin rouge / blanc",
+    "a glass of red / white wine"
+   ],
+   [
+    "une bière, un thé, un café crème",
+    "a beer, a tea, a coffee with milk"
+   ],
+   [
+    "une carafe d'eau",
+    "a jug of tap water (free)"
+   ],
+   [
+    "Pour moi, un thé.",
+    "For me, a tea."
+   ],
+   [
+    "Ça va ? Tout va bien ? / Oui, ça va, merci.",
+    "Everything okay? / Yes, fine, thanks."
+   ],
+   [
+    "C'est très bon.",
+    "It's very good."
+   ],
+   [
+    "Ce n'est pas un thé, c'est un café.",
+    "It's not a tea, it's a coffee."
+   ],
+   [
+    "Il y a une table pour deux ?",
+    "Is there a table for two?"
+   ],
+   [
+    "Autre chose ? / Non, merci.",
+    "Anything else? / No, thank you."
+   ],
+   [
+    "L'addition, s'il vous plaît.",
+    "The bill, please."
+   ]
+  ],
+  "chapter_list": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    14.433,
+    "Warm-up"
+   ],
+   [
+    90.319,
+    "The scene"
+   ],
+   [
+    168.914,
+    "New phrases"
+   ],
+   [
+    414.149,
+    "Build sentences"
+   ],
+   [
+    562.643,
+    "Sound: two kinds of u"
+   ],
+   [
+    628.297,
+    "Shadowing"
+   ],
+   [
+    764.349,
+    "Role-play"
+   ],
+   [
+    894.822,
+    "At natural speed"
+   ],
+   [
+    930.926,
+    "Three sentences of the day"
+   ]
+  ]
+ },
+ {
+  "number": 4,
+  "file": "Cafe-Parle-04-Pardon.mp3",
+  "bytes": 7714033,
+  "seconds": 959.58,
+  "chapters": 10,
+  "lufs": -19.25,
+  "true_peak": -1.26,
+  "codec": "mp3 44100 Hz 1ch 64k",
+  "title": "Pardon ?",
+  "title_en": "Sorry, what? The repair kit",
+  "summary": "The repair kit: six short phrases for when the answer comes back in fast French. Get it repeated, get it slower, ask what a word means, and the polite way to ask for English. Plus the French r and the silent endings.",
+  "phrases": [
+   [
+    "Pardon ?",
+    "Sorry, what?"
+   ],
+   [
+    "Je ne comprends pas.",
+    "I don't understand."
+   ],
+   [
+    "Vous pouvez répéter ?",
+    "Can you repeat?"
+   ],
+   [
+    "Plus lentement, s'il vous plaît.",
+    "More slowly, please."
+   ],
+   [
+    "Ça veut dire quoi ?",
+    "What does that mean?"
+   ],
+   [
+    "Vous parlez anglais ?",
+    "Do you speak English?"
+   ],
+   [
+    "Désolé. / Excusez-moi.",
+    "Sorry. / Excuse me."
+   ],
+   [
+    "Ah, d'accord !",
+    "Ah, okay!"
+   ],
+   [
+    "Je parle un peu français.",
+    "I speak a little French."
+   ],
+   [
+    "Comment dit-on ça en français ?",
+    "How do you say that in French?"
+   ],
+   [
+    "Merci beaucoup. / De rien.",
+    "Thank you very much. / You're welcome."
+   ],
+   [
+    "Par carte, s'il vous plaît.",
+    "By card, please."
+   ],
+   [
+    "Heard, not learned: jambon, poulet, fromage, un sac",
+    "ham, chicken, cheese, a bag"
+   ]
+  ],
+  "chapter_list": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    20.743,
+    "Warm-up"
+   ],
+   [
+    103.942,
+    "The scene"
+   ],
+   [
+    209.256,
+    "The repair kit"
+   ],
+   [
+    429.263,
+    "Build sentences"
+   ],
+   [
+    549.042,
+    "The wall of French"
+   ],
+   [
+    636.697,
+    "Sound: the French r, and silent endings"
+   ],
+   [
+    681.011,
+    "Shadowing"
+   ],
+   [
+    807.297,
+    "Role-play"
+   ],
+   [
+    932.867,
+    "Three sentences of the day"
+   ]
+  ]
+ },
+ {
+  "number": 5,
+  "file": "Cafe-Parle-05-Conversation-Lab.mp3",
+  "bytes": 5347080,
+  "seconds": 663.72,
+  "chapters": 9,
+  "lufs": -19.26,
+  "true_peak": -1.6,
+  "codec": "mp3 44100 Hz 1ch 64k",
+  "title": "Le labo : semaine 1",
+  "title_en": "Conversation Lab, week 1",
+  "summary": "No new material: the whole week mixed and sped up. Quick-fire review, prices at full speed, three scenes with surprises, then the Week 1 check: order two things, ask the price, pay and leave, with no English.",
+  "phrases": [
+   [
+    "The Week 1 check",
+    "Order two things, ask the price, pay and leave. About 30 seconds, no English."
+   ],
+   [
+    "Passed?",
+    "Move on to Week 2: the hotel, and introducing yourself."
+   ],
+   [
+    "Nearly?",
+    "Play this episode again tomorrow."
+   ],
+   [
+    "Not yet?",
+    "Replay episodes 2 to 4, then come back."
+   ],
+   [
+    "Your recording",
+    "60 seconds on your phone, ordering breakfast from bonjour to au revoir. Keep it."
+   ],
+   [
+    "Heard, not learned: Il n'y a plus de baguettes.",
+    "There are no baguettes left."
+   ]
+  ],
+  "chapter_list": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    17.361,
+    "Quick-fire"
+   ],
+   [
+    173.246,
+    "Numbers and prices"
+   ],
+   [
+    250.123,
+    "Listening lab"
+   ],
+   [
+    354.853,
+    "Scene 1: the bakery"
+   ],
+   [
+    408.569,
+    "Scene 2: the terrace"
+   ],
+   [
+    474.025,
+    "Scene 3: something goes wrong"
+   ],
+   [
+    548.732,
+    "The week 1 check"
+   ],
+   [
+    635.434,
+    "Your recording"
+   ]
+  ]
+ }
+]

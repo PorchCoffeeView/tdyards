@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Café Parlé</title>
+    <link>https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/README.md</link>
+    <atom:link href="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>A spoken French course for complete beginners, in short episodes. You hear a scene, the host takes it apart in English, and you say every line out loud in the pauses. Season 1 is week 1: the café and the bakery.</description>
+    <itunes:subtitle>French you say out loud</itunes:subtitle>
+    <itunes:summary>A spoken French course for complete beginners, in short episodes. You hear a scene, the host takes it apart in English, and you say every line out loud in the pauses. Season 1 is week 1: the café and the bakery.</itunes:summary>
+    <itunes:author>Café Parlé</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning"/>
+    </itunes:category>
+    <itunes:image href="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/cover.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/cover.jpg</url>
+      <title>Café Parlé</title>
+      <link>https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/README.md</link>
+    </image>
+    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <generator>Café Parlé build scripts</generator>
+    <item>
+      <title>Un café, s'il vous plaît (A coffee, please)</title>
+      <itunes:title>Un café, s'il vous plaît (A coffee, please)</itunes:title>
+      <guid isPermaLink="false">cafe-parle-s01e01</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/Cafe-Parle-01-Un-cafe.mp3" length="6577925" type="audio/mpeg"/>
+      <itunes:duration>818</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>You walk into a bakery in Paris and order a coffee and a croissant. The greeting ritual, asking politely, asking the price, numbers 1 to 10, and your first curveball: for here or to go?</itunes:summary>
+      <description><![CDATA[<p>You walk into a bakery in Paris and order a coffee and a croissant. The greeting ritual, asking politely, asking the price, numbers 1 to 10, and your first curveball: for here or to go?</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Bonjour.</b> — Hello. Say it first, every time.</li><li><b>Je voudrais un café, s'il vous plaît.</b> — I'd like a coffee, please.</li><li><b>Et avec ça ?</b> — Anything else?</li><li><b>Un croissant / une baguette</b> — a croissant / a baguette</li><li><b>C'est tout.</b> — That's all.</li><li><b>C'est combien ?</b> — How much is it?</li><li><b>Ça fait quatre euros cinquante.</b> — That comes to 4.50.</li><li><b>Voilà.</b> — Here you go.</li><li><b>Sur place ou à emporter ?</b> — For here or to go?</li><li><b>Merci, bonne journée, au revoir.</b> — Thanks, have a good day, goodbye.</li><li><b>un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix</b> — 1 to 10</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:19 The scene</li><li>1:13 New phrases</li><li>3:56 Numbers 1 to 10</li><li>4:49 Un or une</li><li>5:17 Build sentences</li><li>7:21 Shadowing</li><li>8:58 Role-play</li><li>10:37 At natural speed</li><li>11:05 Quick-fire review</li><li>12:34 Pronunciation</li><li>13:08 Three sentences of the day</li></ul>]]></description>
+      <content:encoded><![CDATA[<p>You walk into a bakery in Paris and order a coffee and a croissant. The greeting ritual, asking politely, asking the price, numbers 1 to 10, and your first curveball: for here or to go?</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Bonjour.</b> — Hello. Say it first, every time.</li><li><b>Je voudrais un café, s'il vous plaît.</b> — I'd like a coffee, please.</li><li><b>Et avec ça ?</b> — Anything else?</li><li><b>Un croissant / une baguette</b> — a croissant / a baguette</li><li><b>C'est tout.</b> — That's all.</li><li><b>C'est combien ?</b> — How much is it?</li><li><b>Ça fait quatre euros cinquante.</b> — That comes to 4.50.</li><li><b>Voilà.</b> — Here you go.</li><li><b>Sur place ou à emporter ?</b> — For here or to go?</li><li><b>Merci, bonne journée, au revoir.</b> — Thanks, have a good day, goodbye.</li><li><b>un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix</b> — 1 to 10</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:19 The scene</li><li>1:13 New phrases</li><li>3:56 Numbers 1 to 10</li><li>4:49 Un or une</li><li>5:17 Build sentences</li><li>7:21 Shadowing</li><li>8:58 Role-play</li><li>10:37 At natural speed</li><li>11:05 Quick-fire review</li><li>12:34 Pronunciation</li><li>13:08 Three sentences of the day</li></ul>]]></content:encoded>
+      <podcast:transcript url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/transcripts/ep01.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
+      <title>À la boulangerie (At the bakery)</title>
+      <itunes:title>À la boulangerie (At the bakery)</itunes:title>
+      <guid isPermaLink="false">cafe-parle-s01e02</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/Cafe-Parle-02-A-la-boulangerie.mp3" length="7613212" type="audio/mpeg"/>
+      <itunes:duration>947</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>At the bakery: ask what they have, say what you'll take, and understand prices up to twenty euros. Numbers 11 to 20, and the three nasal vowels.</itunes:summary>
+      <description><![CDATA[<p>At the bakery: ask what they have, say what you'll take, and understand prices up to twenty euros. Numbers 11 to 20, and the three nasal vowels.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Vous avez des croissants ?</b> — Do you have croissants?</li><li><b>Oui, bien sûr.</b> — Yes, of course.</li><li><b>Je prends deux croissants.</b> — I'll take two croissants.</li><li><b>un pain au chocolat</b> — a chocolate croissant</li><li><b>Alors, ...</b> — So, ... (buys you thinking time)</li><li><b>onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt</b> — 11 to 20</li><li><b>Non, merci.</b> — No, thank you.</li><li><b>cinquante</b> — fifty</li><li><b>Ça fait douze euros vingt.</b> — That comes to 12.20.</li><li><b>Sound: vingt, bien, pain / bonjour, combien, onze / croissant, je prends, cinquante</b> — the three nasal vowels</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:17 Warm-up</li><li>1:25 The scene</li><li>2:30 New phrases</li><li>4:24 Numbers 11 to 20</li><li>5:41 Prices</li><li>7:14 Prices by ear</li><li>8:08 Build sentences</li><li>10:12 Sound: the nasal vowels</li><li>11:14 Shadowing</li><li>13:02 Role-play</li><li>14:47 At natural speed</li><li>15:19 Three sentences of the day</li></ul>]]></description>
+      <content:encoded><![CDATA[<p>At the bakery: ask what they have, say what you'll take, and understand prices up to twenty euros. Numbers 11 to 20, and the three nasal vowels.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Vous avez des croissants ?</b> — Do you have croissants?</li><li><b>Oui, bien sûr.</b> — Yes, of course.</li><li><b>Je prends deux croissants.</b> — I'll take two croissants.</li><li><b>un pain au chocolat</b> — a chocolate croissant</li><li><b>Alors, ...</b> — So, ... (buys you thinking time)</li><li><b>onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt</b> — 11 to 20</li><li><b>Non, merci.</b> — No, thank you.</li><li><b>cinquante</b> — fifty</li><li><b>Ça fait douze euros vingt.</b> — That comes to 12.20.</li><li><b>Sound: vingt, bien, pain / bonjour, combien, onze / croissant, je prends, cinquante</b> — the three nasal vowels</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:17 Warm-up</li><li>1:25 The scene</li><li>2:30 New phrases</li><li>4:24 Numbers 11 to 20</li><li>5:41 Prices</li><li>7:14 Prices by ear</li><li>8:08 Build sentences</li><li>10:12 Sound: the nasal vowels</li><li>11:14 Shadowing</li><li>13:02 Role-play</li><li>14:47 At natural speed</li><li>15:19 Three sentences of the day</li></ul>]]></content:encoded>
+      <podcast:transcript url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/transcripts/ep02.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
+      <title>En terrasse (On the café terrace)</title>
+      <itunes:title>En terrasse (On the café terrace)</itunes:title>
+      <guid isPermaLink="false">cafe-parle-s01e03</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/Cafe-Parle-03-En-terrasse.mp3" length="7726966" type="audio/mpeg"/>
+      <itunes:duration>961</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>An evening on a café terrace: a table for two, wine, beer and the free jug of water, saying that something is good, and asking for the bill. Plus c'est / ce n'est pas, il y a, and the two French u sounds.</itunes:summary>
+      <description><![CDATA[<p>An evening on a café terrace: a table for two, wine, beer and the free jug of water, saying that something is good, and asking for the bill. Plus c'est / ce n'est pas, il y a, and the two French u sounds.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Bonsoir. / Bonne soirée.</b> — Good evening. / Have a good evening.</li><li><b>Une table pour deux, s'il vous plaît.</b> — A table for two, please.</li><li><b>Vous désirez ?</b> — What would you like?</li><li><b>un verre de vin rouge / blanc</b> — a glass of red / white wine</li><li><b>une bière, un thé, un café crème</b> — a beer, a tea, a coffee with milk</li><li><b>une carafe d'eau</b> — a jug of tap water (free)</li><li><b>Pour moi, un thé.</b> — For me, a tea.</li><li><b>Ça va ? Tout va bien ? / Oui, ça va, merci.</b> — Everything okay? / Yes, fine, thanks.</li><li><b>C'est très bon.</b> — It's very good.</li><li><b>Ce n'est pas un thé, c'est un café.</b> — It's not a tea, it's a coffee.</li><li><b>Il y a une table pour deux ?</b> — Is there a table for two?</li><li><b>Autre chose ? / Non, merci.</b> — Anything else? / No, thank you.</li><li><b>L'addition, s'il vous plaît.</b> — The bill, please.</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:14 Warm-up</li><li>1:30 The scene</li><li>2:48 New phrases</li><li>6:54 Build sentences</li><li>9:22 Sound: two kinds of u</li><li>10:28 Shadowing</li><li>12:44 Role-play</li><li>14:54 At natural speed</li><li>15:30 Three sentences of the day</li></ul>]]></description>
+      <content:encoded><![CDATA[<p>An evening on a café terrace: a table for two, wine, beer and the free jug of water, saying that something is good, and asking for the bill. Plus c'est / ce n'est pas, il y a, and the two French u sounds.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Bonsoir. / Bonne soirée.</b> — Good evening. / Have a good evening.</li><li><b>Une table pour deux, s'il vous plaît.</b> — A table for two, please.</li><li><b>Vous désirez ?</b> — What would you like?</li><li><b>un verre de vin rouge / blanc</b> — a glass of red / white wine</li><li><b>une bière, un thé, un café crème</b> — a beer, a tea, a coffee with milk</li><li><b>une carafe d'eau</b> — a jug of tap water (free)</li><li><b>Pour moi, un thé.</b> — For me, a tea.</li><li><b>Ça va ? Tout va bien ? / Oui, ça va, merci.</b> — Everything okay? / Yes, fine, thanks.</li><li><b>C'est très bon.</b> — It's very good.</li><li><b>Ce n'est pas un thé, c'est un café.</b> — It's not a tea, it's a coffee.</li><li><b>Il y a une table pour deux ?</b> — Is there a table for two?</li><li><b>Autre chose ? / Non, merci.</b> — Anything else? / No, thank you.</li><li><b>L'addition, s'il vous plaît.</b> — The bill, please.</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:14 Warm-up</li><li>1:30 The scene</li><li>2:48 New phrases</li><li>6:54 Build sentences</li><li>9:22 Sound: two kinds of u</li><li>10:28 Shadowing</li><li>12:44 Role-play</li><li>14:54 At natural speed</li><li>15:30 Three sentences of the day</li></ul>]]></content:encoded>
+      <podcast:transcript url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/transcripts/ep03.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
+      <title>Pardon ? (Sorry, what? The repair kit)</title>
+      <itunes:title>Pardon ? (Sorry, what? The repair kit)</itunes:title>
+      <guid isPermaLink="false">cafe-parle-s01e04</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/Cafe-Parle-04-Pardon.mp3" length="7714033" type="audio/mpeg"/>
+      <itunes:duration>960</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>The repair kit: six short phrases for when the answer comes back in fast French. Get it repeated, get it slower, ask what a word means, and the polite way to ask for English. Plus the French r and the silent endings.</itunes:summary>
+      <description><![CDATA[<p>The repair kit: six short phrases for when the answer comes back in fast French. Get it repeated, get it slower, ask what a word means, and the polite way to ask for English. Plus the French r and the silent endings.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Pardon ?</b> — Sorry, what?</li><li><b>Je ne comprends pas.</b> — I don't understand.</li><li><b>Vous pouvez répéter ?</b> — Can you repeat?</li><li><b>Plus lentement, s'il vous plaît.</b> — More slowly, please.</li><li><b>Ça veut dire quoi ?</b> — What does that mean?</li><li><b>Vous parlez anglais ?</b> — Do you speak English?</li><li><b>Désolé. / Excusez-moi.</b> — Sorry. / Excuse me.</li><li><b>Ah, d'accord !</b> — Ah, okay!</li><li><b>Je parle un peu français.</b> — I speak a little French.</li><li><b>Comment dit-on ça en français ?</b> — How do you say that in French?</li><li><b>Merci beaucoup. / De rien.</b> — Thank you very much. / You're welcome.</li><li><b>Par carte, s'il vous plaît.</b> — By card, please.</li><li><b>Heard, not learned: jambon, poulet, fromage, un sac</b> — ham, chicken, cheese, a bag</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:20 Warm-up</li><li>1:43 The scene</li><li>3:29 The repair kit</li><li>7:09 Build sentences</li><li>9:09 The wall of French</li><li>10:36 Sound: the French r, and silent endings</li><li>11:21 Shadowing</li><li>13:27 Role-play</li><li>15:32 Three sentences of the day</li></ul>]]></description>
+      <content:encoded><![CDATA[<p>The repair kit: six short phrases for when the answer comes back in fast French. Get it repeated, get it slower, ask what a word means, and the polite way to ask for English. Plus the French r and the silent endings.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>Pardon ?</b> — Sorry, what?</li><li><b>Je ne comprends pas.</b> — I don't understand.</li><li><b>Vous pouvez répéter ?</b> — Can you repeat?</li><li><b>Plus lentement, s'il vous plaît.</b> — More slowly, please.</li><li><b>Ça veut dire quoi ?</b> — What does that mean?</li><li><b>Vous parlez anglais ?</b> — Do you speak English?</li><li><b>Désolé. / Excusez-moi.</b> — Sorry. / Excuse me.</li><li><b>Ah, d'accord !</b> — Ah, okay!</li><li><b>Je parle un peu français.</b> — I speak a little French.</li><li><b>Comment dit-on ça en français ?</b> — How do you say that in French?</li><li><b>Merci beaucoup. / De rien.</b> — Thank you very much. / You're welcome.</li><li><b>Par carte, s'il vous plaît.</b> — By card, please.</li><li><b>Heard, not learned: jambon, poulet, fromage, un sac</b> — ham, chicken, cheese, a bag</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:20 Warm-up</li><li>1:43 The scene</li><li>3:29 The repair kit</li><li>7:09 Build sentences</li><li>9:09 The wall of French</li><li>10:36 Sound: the French r, and silent endings</li><li>11:21 Shadowing</li><li>13:27 Role-play</li><li>15:32 Three sentences of the day</li></ul>]]></content:encoded>
+      <podcast:transcript url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/transcripts/ep04.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
+      <title>Le labo : semaine 1 (Conversation Lab, week 1)</title>
+      <itunes:title>Le labo : semaine 1 (Conversation Lab, week 1)</itunes:title>
+      <guid isPermaLink="false">cafe-parle-s01e05</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/Cafe-Parle-05-Conversation-Lab.mp3" length="5347080" type="audio/mpeg"/>
+      <itunes:duration>664</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>No new material: the whole week mixed and sped up. Quick-fire review, prices at full speed, three scenes with surprises, then the Week 1 check: order two things, ask the price, pay and leave, with no English.</itunes:summary>
+      <description><![CDATA[<p>No new material: the whole week mixed and sped up. Quick-fire review, prices at full speed, three scenes with surprises, then the Week 1 check: order two things, ask the price, pay and leave, with no English.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>The Week 1 check</b> — Order two things, ask the price, pay and leave. About 30 seconds, no English.</li><li><b>Passed?</b> — Move on to Week 2: the hotel, and introducing yourself.</li><li><b>Nearly?</b> — Play this episode again tomorrow.</li><li><b>Not yet?</b> — Replay episodes 2 to 4, then come back.</li><li><b>Your recording</b> — 60 seconds on your phone, ordering breakfast from bonjour to au revoir. Keep it.</li><li><b>Heard, not learned: Il n'y a plus de baguettes.</b> — There are no baguettes left.</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:17 Quick-fire</li><li>2:53 Numbers and prices</li><li>4:10 Listening lab</li><li>5:54 Scene 1: the bakery</li><li>6:48 Scene 2: the terrace</li><li>7:54 Scene 3: something goes wrong</li><li>9:08 The week 1 check</li><li>10:35 Your recording</li></ul>]]></description>
+      <content:encoded><![CDATA[<p>No new material: the whole week mixed and sped up. Quick-fire review, prices at full speed, three scenes with surprises, then the Week 1 check: order two things, ask the price, pay and leave, with no English.</p><p>Speak out loud in every pause. If a pause is too short, pause the player; if the French is too fast, set the playback speed to 0.75.</p><p><b>In this episode</b></p><ul><li><b>The Week 1 check</b> — Order two things, ask the price, pay and leave. About 30 seconds, no English.</li><li><b>Passed?</b> — Move on to Week 2: the hotel, and introducing yourself.</li><li><b>Nearly?</b> — Play this episode again tomorrow.</li><li><b>Not yet?</b> — Replay episodes 2 to 4, then come back.</li><li><b>Your recording</b> — 60 seconds on your phone, ordering breakfast from bonjour to au revoir. Keep it.</li><li><b>Heard, not learned: Il n'y a plus de baguettes.</b> — There are no baguettes left.</li></ul><p><b>Sections</b></p><ul><li>0:00 Intro</li><li>0:17 Quick-fire</li><li>2:53 Numbers and prices</li><li>4:10 Listening lab</li><li>5:54 Scene 1: the bakery</li><li>6:48 Scene 2: the terrace</li><li>7:54 Scene 3: something goes wrong</li><li>9:08 The week 1 check</li><li>10:35 Your recording</li></ul>]]></content:encoded>
+      <podcast:transcript url="https://raw.githubusercontent.com/PorchCoffeeView/tdyards/cafe-parle/transcripts/ep05.vtt" type="text/vtt" language="en"/>
+    </item>
+  </channel>
+</rss>
